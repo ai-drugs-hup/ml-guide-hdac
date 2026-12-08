@@ -95,8 +95,8 @@ than the recipe alone.
 The data and trained model weights in this archive are released under
 [Creative Commons Attribution 4.0 International (CC-BY-4.0)](https://creativecommons.org/licenses/by/4.0/).
 You may share and adapt them, including commercially, provided you give appropriate credit, link
-to the licence, and indicate whether changes were made. Please cite the article and the code
-deposit, https://doi.org/10.5281/zenodo.21863892.
+to the licence, and indicate whether changes were made. Please cite the article,
+https://doi.org/10.1039/d6ra07401d, and the code deposit, https://doi.org/10.5281/zenodo.21863892.
 
 The analysis code in the repository is separately licensed under the MIT License.
 

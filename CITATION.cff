@@ -4,8 +4,8 @@ title: >-
   ml-guide-hdac: code for "Machine learning-guided design and synthesis of benzimidazole-based
   HDAC inhibitors: prospective validation of a fine-tuned pretrained graph transformer"
 abstract: >-
-  Code accompanying the manuscript. A pretrained GROVER graph transformer is fine-tuned on HDAC
-  activity data and used, as a three-classifier ensemble, to prioritise synthetically accessible
+  Code accompanying the article published in RSC Advances (doi:10.1039/d6ra07401d). A pretrained
+  GROVER graph transformer is fine-tuned on HDAC activity data and used, as a three-classifier ensemble, to prioritise synthetically accessible
   candidates from sixty designed compounds; series IX was the only series predicted active by all
   three classifiers, and all six members were synthesised and biologically evaluated. The
   repository loads the distributed models and reproduces the held-out benchmark, the five-fold
@@ -97,3 +97,39 @@ authors:
     affiliation: >-
       Faculty of Pharmaceutical Chemistry and Technology, Hanoi University of Pharmacy,
       Hanoi 10000, Vietnam
+references:
+  - type: article
+    title: >-
+      Machine learning-guided design and synthesis of benzimidazole-based HDAC inhibitors: prospective validation of a fine-tuned pretrained graph transformer
+    authors:
+      - family-names: Truong
+        given-names: Duc Toan
+        orcid: "https://orcid.org/0000-0001-5562-621X"
+      - family-names: Nguyen
+        given-names: Thanh Cong
+        orcid: "https://orcid.org/0000-0002-6247-8128"
+      - family-names: Nguyen
+        given-names: Thi Thuan
+        orcid: "https://orcid.org/0009-0000-8408-2776"
+      - family-names: Tran
+        given-names: Thi Thuy Mai
+        orcid: "https://orcid.org/0009-0006-3912-5056"
+      - family-names: Duong
+        given-names: Tien Anh
+        orcid: "https://orcid.org/0000-0002-0695-7992"
+      - family-names: Pham
+        given-names: Duc-Vinh
+        orcid: "https://orcid.org/0000-0002-3098-3541"
+      - family-names: Nam
+        given-names: Nguyen Hai
+        orcid: "https://orcid.org/0000-0001-8475-2530"
+      - family-names: Baecker
+        given-names: Daniel
+        orcid: "https://orcid.org/0000-0002-1963-9838"
+      - family-names: Do
+        given-names: Thi Mai Dung
+        orcid: "https://orcid.org/0000-0003-3326-2464"
+    journal: RSC Advances
+    year: 2026
+    doi: 10.1039/d6ra07401d
+    url: "https://doi.org/10.1039/d6ra07401d"

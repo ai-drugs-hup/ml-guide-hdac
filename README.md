@@ -1,10 +1,11 @@
 # Machine learning-guided design and synthesis of benzimidazole-based HDAC inhibitors: prospective validation of a fine-tuned pretrained graph transformer
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21863892.svg)](https://doi.org/10.5281/zenodo.21863892)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21863892.svg)](https://doi.org/10.5281/zenodo.21863892) [![Article DOI](https://img.shields.io/badge/Article%20DOI-10.1039%2Fd6ra07401d-007ec6)](https://doi.org/10.1039/d6ra07401d)
 
 ![Graphical abstract: molecular 2D graphs are encoded by a fine-tuned GROVER representation model and classified by random forest, XGBoost and MLP classifiers; 60 designed compounds are screened down to 6 synthesised compounds of series IX; these are evaluated for HDAC inhibition, cytotoxicity, cell-cycle effects and apoptosis, with IXf inhibiting HDAC at 19.33 nM against 79.95 nM for SAHA.](documents/toc-graphic.png)
 
-Code accompanying the manuscript. A pretrained [GROVER](https://github.com/tencent-ailab/grover)
+Code accompanying the article published in *RSC Advances*
+([10.1039/d6ra07401d](https://doi.org/10.1039/d6ra07401d)). A pretrained [GROVER](https://github.com/tencent-ailab/grover)
 graph transformer is fine-tuned on HDAC activity data and used to prioritise synthetically
 accessible candidates from a designed series. The predictions are then validated prospectively:
 the selected compounds were synthesised, and evaluated by docking, molecular dynamics and
@@ -194,7 +195,19 @@ Questions about the code, the dataset, or requests for the archive of trained mo
 
 ## Citation
 
-This code is for reviewing purpose.
+If you use this work, please cite the article:
+
+```bibtex
+@article{truong2026machine,
+  title   = {Machine learning-guided design and synthesis of benzimidazole-based HDAC inhibitors: prospective validation of a fine-tuned pretrained graph transformer},
+  author  = {Duc Toan Truong and Thanh Cong Nguyen and Nguyen Thi Thuan and Tran Thi Thuy Mai and Tien-Anh Duong and Duc-Vinh Pham and Nguyen Hai Nam and Daniel Baecker and Do Thi Mai Dung},
+  journal = {RSC Advances},
+  year    = {2026},
+  doi     = {10.1039/d6ra07401d}
+}
+```
+
+and the code deposit, [10.5281/zenodo.21863892](https://doi.org/10.5281/zenodo.21863892).
 
 ## Acknowledgement
 
